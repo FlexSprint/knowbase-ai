@@ -1099,3 +1099,93 @@ textarea {
   .chat-column { padding: 20px; }
   .admin-grid { padding: 20px; }
 }
+
+/* ---------- Redesign v2: dark frame, white rounded workspace, pill badges (violet accent) ---------- */
+
+:root {
+  --side: #0c0a18;
+  --side-2: #17142b;
+  --side-3: #1d1936;
+  --side-line: #24203f;
+  --border: #ececf0;
+  --border-soft: #f1f1f4;
+}
+
+body {
+  background: var(--side);
+}
+
+.kb-shell {
+  background: var(--side);
+}
+
+.kb-sidebar {
+  width: 248px;
+}
+
+.kb-main {
+  background: #fff;
+  margin: 8px 8px 8px 0;
+  border-radius: 20px;
+  min-height: calc(100vh - 16px);
+  overflow: clip;
+}
+
+.kb-topbar {
+  position: static;
+  background: #fff;
+  backdrop-filter: none;
+  border-bottom: 0;
+  padding: 22px 28px 4px;
+}
+
+.kb-rail {
+  background: #fafafb;
+}
+
+.panel,
+.msg-card,
+.composer-box,
+.starter-btn {
+  box-shadow: none;
+  border-radius: 16px;
+}
+
+.btn,
+.btn-outline {
+  box-shadow: none;
+  border-radius: 10px;
+}
+
+.btn-outline {
+  border-color: #dcdce2;
+}
+
+.btn-outline:hover:not(:disabled) {
+  background: #f4f4f6;
+  border-color: #dcdce2;
+}
+
+.data-table th {
+  background: #f1f1f4;
+  color: #55555f;
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 0;
+}
+
+.data-table td {
+  border-bottom: 1px solid var(--border);
+}
+
+.data-table tbody tr:hover td {
+  background: #fafafb;
+}
+
+@media (max-width: 900px) {
+  .kb-main {
+    margin: 0;
+    border-radius: 0;
+  }
+}
